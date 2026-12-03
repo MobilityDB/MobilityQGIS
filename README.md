@@ -1,3 +1,8 @@
+> **This repository is archived.** [MOVE](https://github.com/MobilityDB/move) is the QGIS plugin
+> of the MobilityDB ecosystem: it draws the results of MobilityDB queries as QGIS layers animated by
+> the temporal controller, the approach the console scripts below explore. What follows is the
+> report of that exploration.
+
 # Visualizing Mobility data using QGIS
 The work presented here was carried out as part of an MA1 project at the ULB. It attempts to explore and compare different ways to visualize Mobility data using QGIS, a desktop application that can be used to view, edit and analyze geospatial data.
 
